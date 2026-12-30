@@ -1,1 +1,2 @@
 indicator,type,category,action,confidence,context,campaign,source,source_url,first_seen,last_seen
+89.124.117.240,ipv4,operator_infra,hunt_only,medium,Outbound destination PaperCut lists as an IOC for attacked NG/MF Application Servers. Exact role not stated. PaperCut's advance notice describes the attacks as AI-generated; no framework named. In a VPN/datacenter range on the MISP warninglists: recheck ownership before blocking,PaperCut NG/MF zero-day chains (PaperCut),PaperCut,https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/,,

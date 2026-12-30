@@ -13,7 +13,7 @@ let HuntOnlyCIDRs = dynamic([
     
 ]);
 let HuntOnlyIPs = dynamic([   // Do not block. VPN exits, shared hosting and addresses with no stated role; see iocs.csv context
-    
+    "89.124.117.240"
 ]);
 let IOCDomains = dynamic([
     

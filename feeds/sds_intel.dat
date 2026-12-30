@@ -1,1 +1,2 @@
 #fields	indicator	indicator_type	meta.source	meta.desc	meta.url	meta.do_notice
+89.124.117.240	Intel::ADDR	PaperCut	PaperCut NG/MF zero-day chains (PaperCut): Outbound destination PaperCut lists as an IOC for attacked NG/MF Application Servers. Exact role not stated. PaperCut's advance notice describes the attacks as AI-generated; no framework named. In a VPN/datacenter range on the MISP warninglists: recheck ownership before blocking	https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/	F

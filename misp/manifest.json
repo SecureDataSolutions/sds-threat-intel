@@ -1,1 +1,23 @@
-{}
+{
+ "a929f0ee-d910-5d1d-ab84-034c3095e088": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-30",
+  "info": "PaperCut: PaperCut NG/MF zero-day chains (PaperCut)",
+  "threat_level_id": "2",
+  "timestamp": "1798618331"
+ }
+}
