@@ -1,0 +1,27 @@
+{
+ "id": "bundle--85c88a57-9c30-5430-83e6-41060eaef7d6",
+ "objects": [
+  {
+   "created": "2017-01-20T00:00:00.000Z",
+   "definition": {
+    "tlp": "white"
+   },
+   "definition_type": "tlp",
+   "id": "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9",
+   "name": "TLP:WHITE",
+   "spec_version": "2.1",
+   "type": "marking-definition"
+  },
+  {
+   "contact_information": "https://www.sdsitgroup.com",
+   "created": "2026-12-30T00:00:00.000Z",
+   "id": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "identity_class": "organization",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "name": "Secure Data Solutions",
+   "spec_version": "2.1",
+   "type": "identity"
+  }
+ ],
+ "type": "bundle"
+}
